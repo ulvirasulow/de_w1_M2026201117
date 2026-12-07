@@ -1,0 +1,20 @@
+[
+    {
+        "method": "Python Generator",
+        "average_seconds": 5.413756099995226,
+        "average_peak_memory_mib": 3.3971354166666665,
+        "maximum_memory_mib": 3.40234375
+    },
+    {
+        "method": "Pandas Chunksize",
+        "average_seconds": 8.095738800009713,
+        "average_peak_memory_mib": 3.3958333333333335,
+        "maximum_memory_mib": 3.3984375
+    },
+    {
+        "method": "DuckDB",
+        "average_seconds": 1.03624233333782,
+        "average_peak_memory_mib": 3.3958333333333335,
+        "maximum_memory_mib": 3.3984375
+    }
+]
