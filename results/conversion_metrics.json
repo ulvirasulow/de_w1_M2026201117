@@ -1,0 +1,49 @@
+{
+    "student_id": "M2026201117",
+    "generator_seed": 2026201117,
+    "source_file": "data\\sales_2026201117.csv",
+    "source_size_mb": 45.375133,
+    "chunk_size": 100000,
+    "benchmark_runs": 3,
+    "results": [
+        {
+            "format": "JSON Lines",
+            "file": "data\\sales.jsonl",
+            "rows": 1045523,
+            "size_mb": 105.050108,
+            "write_times_seconds": [
+                12.595847899967339,
+                12.1082392000244,
+                12.150330299977213
+            ],
+            "average_write_seconds": 12.28480579998965,
+            "size_reduction_percent": -131.51471093208698
+        },
+        {
+            "format": "Parquet Snappy",
+            "file": "data\\sales_snappy.parquet",
+            "rows": 1045523,
+            "size_mb": 10.619445,
+            "write_times_seconds": [
+                8.630676899978425,
+                8.63819919998059,
+                8.404407900001388
+            ],
+            "average_write_seconds": 8.557761333320135,
+            "size_reduction_percent": 76.59633306198795
+        },
+        {
+            "format": "Parquet ZSTD",
+            "file": "data\\sales_zstd.parquet",
+            "rows": 1045523,
+            "size_mb": 7.038931,
+            "write_times_seconds": [
+                8.857526499952655,
+                8.516195299976971,
+                8.615312199981418
+            ],
+            "average_write_seconds": 8.66301133330368,
+            "size_reduction_percent": 84.48724987759265
+        }
+    ]
+}
