@@ -1,0 +1,30 @@
+[
+    {
+        "format":"CSV",
+        "size_mb":45.375133,
+        "write_seconds":null,
+        "full_read_seconds":1.3462972,
+        "amount_read_seconds":0.4503081
+    },
+    {
+        "format":"JSON Lines",
+        "size_mb":105.050108,
+        "write_seconds":12.2848058,
+        "full_read_seconds":6.5466724,
+        "amount_read_seconds":6.3618275333
+    },
+    {
+        "format":"Parquet Snappy",
+        "size_mb":10.619445,
+        "write_seconds":8.5577613333,
+        "full_read_seconds":4.0761441,
+        "amount_read_seconds":0.7896044333
+    },
+    {
+        "format":"Parquet ZSTD",
+        "size_mb":7.038931,
+        "write_seconds":8.6630113333,
+        "full_read_seconds":0.7789303,
+        "amount_read_seconds":0.7205467667
+    }
+]
